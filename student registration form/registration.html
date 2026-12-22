@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Segoe UI, Tahoma, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            max-width: 680px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+        h2 {
+            color: #1f3c88;
+        }
+        form {
+            background: #ffffff;
+            padding: 20px 25px;
+            border: 1px solid #dcdcdc;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 14px;
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .inline-label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 12px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #bbb;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            background-color: #1f3c88;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        input[type="submit"]:hover {
+            background-color: #152b63;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #ffffff;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #1f3c88;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form action="#" method="post">
+        <div class="form-group">
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+        </div>
+
+        <div class="form-group">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+        </div>
+
+        <div class="form-group">
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male" class="inline-label">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female" class="inline-label">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other" class="inline-label">Other</label>
+        </div>
+
+        <div class="form-group">
+            <label for="course">Select Course:</label>
+            <select id="course" name="course" required>
+                <option value="">-- Choose a course --</option>
+                <option value="B.Tech CSE">B.Tech Computer Science &amp; Engineering</option>
+                <option value="B.Tech AI & ML">B.Tech AI &amp; Machine Learning</option>
+                <option value="BCA">Bachelor of Computer Applications (BCA)</option>
+                <option value="B.Tech IT">B.Tech Information Technology</option>
+            </select>
+        </div>
+
+        <input type="submit" value="Register Student">
+    </form>
+
+    <h2>Registered Students List</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Roll Number</th>
+                <th>Course</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ashish Raj</td>
+                <td>RU26CSE001</td>
+                <td>B.Tech CSE</td>
+            </tr>
+            <tr>
+                <td>Aarav Sharma</td>
+                <td>RU26CSE014</td>
+                <td>B.Tech AI &amp; ML</td>
+            </tr>
+            <tr>
+                <td>priya Verma</td>
+                <td>RU26BCA022</td>
+                <td>BCA</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
